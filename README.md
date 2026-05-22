@@ -1,6 +1,6 @@
 # Трекер чтения статей
 
-**Шаблон проекта:** `Трекер чтения статей`
+**Проект:** `Трекер чтения статей`
 
 **Ссылка на GitHub:** `https://github.com/pipelineOfProjects1t/collab-dev-project`
 
